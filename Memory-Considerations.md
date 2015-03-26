@@ -13,20 +13,18 @@ I should note however - since none of these textures end up on the GPU, as they 
 
 The recommended mod layout would be as follows
 
-[code]
-GameData/MyAwesomePlanet
-|
----- MyAwesomePlanet.cfg
----- PluginData/
-    |
-    ---- HeightMap.png
-    ---- ColorMap.png
-    ---- BiomeMap.png
----- Textures/
-    |
-    ---- ScaledColorMap.dds
-    ---- ScaledNormalMap.dds
-[/code]
+`GameData/MyAwesomePlanet`
+`|`
+`---- MyAwesomePlanet.cfg`
+`---- PluginData/`
+    `|`
+    `---- HeightMap.png`
+    `---- ColorMap.png`
+    `---- BiomeMap.png`
+`---- Textures/`
+    `|`
+    `---- ScaledColorMap.dds`
+    `---- ScaledNormalMap.dds`
 
 For a thought experiment, lets say you are running seriously high quality textures (8k x 8k)
 The height map and color map together represent 4x 8 bit channels (32 bits x 8k x 8k) = 256 MB
