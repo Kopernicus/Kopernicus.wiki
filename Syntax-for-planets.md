@@ -1,1 +1,1 @@
-The syntax for Kopernicus is explained here.
+The syntax for Kopernicus is explained here. 
