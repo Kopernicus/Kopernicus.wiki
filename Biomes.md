@@ -1,1 +1,1 @@
-This is a subset of the Properties block
+This is a subblock of the [Properties](https://github.com/BryceSchroeder/Kopernicus/wiki/Properties) block. It defines the biomes for a body.
