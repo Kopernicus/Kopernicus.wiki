@@ -46,3 +46,16 @@ Now this is just the memory consumed by the resources themselves, there is poten
 The best memory efficiency is with planets/moons like Gilly. Gilly doesn't have a heightmap or colormap that is used in the PQS generation process. There is a low resolution color map and a normal map that is used to texture the scaled space (map view) version of the body. Other than that, Gilly is procedurally generated for the height and the colors, and has far lower memory impact.
 
 So its up to the artist to strike a balance between raw quality and the performance considerations.
+
+## Other performance tips
+
+You don't need 8K textures to make things look good. Here are a couple of tips that can help you get great looking planets and moons, while still keeping memory use low.
+
+Different textures can be different sizes. You can combine a 2K color map with a 4K normal map, etc. You can use this to your advantage, by making some texture higher res than others. For example, the normal map is what gives a planet or moon its detail and thus benefits more from a higher resolution than the color map. By keeping the color map smaller, you can get a similar level of quality at a smaller memory footprint. A good ratio is making the normal map one order large than the color map. So if you have 2K color map than you pair it with a 4K normal map. This approach is also used by Squad for the stock planets.
+
+Other textures that don't have to be enormous are height maps and biome maps. Height maps don't necessarily need to be 4K/8K for a planet or moon to look good. A body with a 2K color map will do fine with a height map of the same size. Biome maps don't have that much need for high resolution as they just give the info it needs to make the biomes, so you can get away with 1K textures for those even if you have a large planet.
+
+
+
+
+
