@@ -53,9 +53,34 @@ You don't need 8K textures to make things look good. Here are a couple of tips t
 
 Different textures can be different sizes. You can combine a 2K color map with a 4K normal map, etc. You can use this to your advantage, by making some texture higher res than others. For example, the normal map is what gives a planet or moon its detail and thus benefits more from a higher resolution than the color map. By keeping the color map smaller, you can get a similar level of quality at a smaller memory footprint. A good ratio is making the normal map one order large than the color map. So if you have 2K color map than you pair it with a 4K normal map. This approach is also used by Squad for the stock planets.
 
-Other textures that don't have to be enormous are height maps and biome maps. Height maps don't necessarily need to be 4K/8K for a planet or moon to look good. A body with a 2K color map will do fine with a height map of the same size. Biome maps don't have that much need for high resolution as they just give the info it needs to make the biomes, so you can get away with 1K textures for those even if you have a large planet.
+Other textures that don't have to be enormous are height maps and biome maps. Height maps don't necessarily need to be 4K/8K for a planet or moon to look good. A body with a 2K color map will do fine with a height map of the same size. Biome maps really don't have that much need for high resolution as they just give the info it needs to make the biomes, so you can get away with 1K textures for those even if you have a large planet.
 
+Different types of planets/moons are also suited for different resolutions. Small moons don't need as much detail, . Below is how the Outer Planets Mod handles it:
 
+**Small moons/planets (Gilly-Pol sized)**
+_These are small enough that large high-res textures are generally a waste of memory, as something smaller will still look good._
 
+Terrain map: 1K texture
+Color map: 1K texture
+Normal map: 2K texture
+
+**Gas giants**
+_Most gas giants will have blurry, cloudy textures which lose very little detail when shrunk down to lower resolutions. Gas giants also don't need normal or terrain maps._
+
+Color map: 1K texture
+
+**Large moons/planets**
+_These need a bit more detail than the smaller bodies, which is reflected in the larger textures used by OPM._
+
+Terrain map: 2K texture
+Color map: 2K texture
+Normal map: 4K texture
+
+**Large moons/planets with oceans**
+_It might depend on the situation, but planets or moons with oceans generally have detailed coastlines that need an increase of the terrain and color map resolution to really look good._
+
+Terrain map: 4K texture
+Color map: 4K texture
+Normal map: 4K texture
 
 
