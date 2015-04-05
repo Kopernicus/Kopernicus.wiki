@@ -72,6 +72,7 @@ _Most gas giants will have blurry, cloudy textures which lose very little detail
 Color map: 1K texture
 
 **Large moons/planets**
+
 _These need a bit more detail than the smaller bodies, which is reflected in the larger textures used by OPM._
 
 * Terrain map: 2K texture
