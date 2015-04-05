@@ -1,3 +1,5 @@
+These are things you can place in the properties block of a Kopernicus cfg.
+
 description = Here goes the description for the info box of the body that you can access in map view.
 
 radius = The radius (half of the body's diameter) of the body in meters.
@@ -17,3 +19,5 @@ tidallyLocked = A true/false statement that determines if the body is tidally lo
 isHomeWorld = A true/false statement that determines if this is the body that houses KSC. For stability's sake I'd recommend to keep this at false for any bodies you add.
 
 timewarpAltitudeLimits = An array of numbers that determines at which altitude above sealevel certain timewarp altitudes become available. 0 30000 30000 60000 100000 300000 600000 800000 means that 1x timewarp is available at 0 meters, 5x timewarp at 30000 meters all the way up to the max timewarp starting at 800000 meters.
+
+sphereOfInfluence = In meters the sphere of influence of the body. This is generally determined by the GeeASL/Mass of the body, but in case you need it to be unrealistically big or small you can change it here.
