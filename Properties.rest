@@ -2,7 +2,7 @@ The `Properties { }` node in a configuration file for Kopernicus describes the b
 
 ### Example code
 ***
-
+<br>
 Properies
 {
 	description = Here goes the description for the info box of the body that you can access in map view.
