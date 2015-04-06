@@ -1,9 +1,3 @@
-description = Here goes the description for the info box of the body that you can access in map view.
-radius = The radius (half of the body's diameter) of the body in meters.
-mass =  The mass of the body (in kilograms?). You can use scientific notation here, in the following way: 1234567+e20
-geeASL = The gravitational parameter at sea level in Gs. For Earth/Kerbin this would simply be 1.
-rotates = A true/false statement that determines if the body rotates or not. In reality no celestial
-body doesn't rotate, but in KSP the Sun, aka Kerbol, doesn't rotate.
 These are things you can place in the properties block of a Kopernicus cfg.
 
 description = Here goes the description for the info box of the body that you can access in map view.
