@@ -1,5 +1,9 @@
 The `Properties { }` node in a configuration file for Kopernicus describes the planet itself. Parameters like description, mass, gravity and biomes are specified here. 
 
+### Subnodes
+***
+* [Biomes { }](https://github.com/BryceSchroeder/Kopernicus/wiki/Biomes)
+
 ### Example code
 ***
 
