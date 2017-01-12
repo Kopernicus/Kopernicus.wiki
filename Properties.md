@@ -41,7 +41,7 @@ The `Properties { }` node in a configuration file for Kopernicus describes the p
 Example:
 
 `        Properties`
-        `{`
+`        {`
             `description = Some nice description       `
             `radius = 600000`
             `mass = 5.29E+22`
