@@ -9,20 +9,20 @@ The `Light { }` subnode in a configuration file for Kopernicus describes the lig
 |Property|Format|Description|
 |--------|------|-----------|
 |**sunFlare**|?string?|?path to a file?
-|**sunlightColor**|4-tuple|RGBA in 0-1 scale. Light cast in-game
-|**sunlightIntensity**|float| ?
-|**sunlightShadowStrength**|float|?
-|**scaledSunlightColor**|4-tuple|RGBA in 0-1 scale. Applied to _ScaledSpace_ mesh of celestials
-|**scaledSunlightIntensity**|float| ?
-|**IVASunColor**|4-tuple|RGBA in 0-1 scale. _scaledSunlightColor_ inside cockpits
-|**IVASunIntensity**|float| ?
-|**ambientLightColor**|?4-tuple?|RGBA in 0-1 scale.
-|**sunLensFlareColor**|4-tuple|RGBA in 0-1 scale.
-|**givesOffLight**|boolean|_True_ or _False_. Does the body emit light?
-|**sunAU**|float| Distance in meters. ?Something to do with setting AU from parent star to home world?
+|**sunlightColor**|4-tuple|RGBA values in 0-1 scale. Light cast in-game
+|**sunlightIntensity**|float| ?Description here?
+|**sunlightShadowStrength**|float|?Description here?
+|**scaledSunlightColor**|4-tuple|RGBA values in 0-1 scale. Applied to _ScaledSpace_ mesh of celestials
+|**scaledSunlightIntensity**|float| ?Description here?
+|**IVASunColor**|4-tuple|RGBA values in 0-1 scale. _scaledSunlightColor_ inside cockpits
+|**IVASunIntensity**|float| ?Description here?
+|**ambientLightColor**|4-tuple|RGBA values in 0-1 scale.
+|**sunLensFlareColor**|4-tuple|RGBA values in 0-1 scale.
+|**givesOffLight**|boolean|_True_ or _False_. Determines whether the body emits light, or whether it's an object like a black hole.
+|**sunAU**|float| Distance in meters. ?Something to do with setting AU from parent star to home world? What's it for?
 |**luminosity**|float| ?W/m2 reaching top of atmosphere of home world (1AU away from primary)?
 |**insolation**|float| ?value modifying _luminosity_ for power reaching surface?
-|**radiationFactor**|float|?
+|**radiationFactor**|float|?Description here?
 
 
 ##Example:
