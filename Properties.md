@@ -32,6 +32,6 @@ The `Properties { }` node in a configuration file for Kopernicus describes the p
 
 **sphereOfInfluence** = In meters the sphere of influence of the body. This is generally determined by the GeeASL/Mass of the body[1], but in case you need it to be unrealistically big or small you can change it here.
 
-**biomeMap** = file path to the image file for the biomes. Used in conjunction with the Biome subnode to define the biomes on your body
+**biomeMap** = The path to the biome map texture, without the GameData in front of it and with an extension. See the Biome subnode for more information
 
 [1] This does not appear to be true of stock planets and moons in KSP
