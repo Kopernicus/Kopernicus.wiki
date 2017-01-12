@@ -5,12 +5,12 @@ Kopernicus uses a node-based syntax to load its configuration, which is basicall
 * [Properties](https://github.com/BryceSchroeder/Kopernicus/wiki/Properties){ } 
 * ⋅⋅⋅[ScienceValues](https://github.com/Kopernicus/Kopernicus/wiki/ScienceValues) { }
 * [ScaledVersion](https://github.com/Kopernicus/Kopernicus/wiki/ScaledVersion) { }
-* [Light](https://github.com/Kopernicus/Kopernicus/wiki/Light) { }
-* [brightnessCurve](https://github.com/Kopernicus/Kopernicus/wiki/brightnessCurve) { }
-* [Material](https://github.com/Kopernicus/Kopernicus/wiki/ScaledVersion_Material) { }
-* [Coronas](https://github.com/Kopernicus/Kopernicus/wiki/Coronas) { }
-* [Corona](https://github.com/Kopernicus/Kopernicus/wiki/Coronas) { }
-* [Material](https://github.com/Kopernicus/Kopernicus/wiki/Corona_Material) { }
+* ⋅⋅⋅[Light](https://github.com/Kopernicus/Kopernicus/wiki/Light) { }
+* ⋅⋅⋅⋅⋅⋅[brightnessCurve](https://github.com/Kopernicus/Kopernicus/wiki/brightnessCurve) { }
+* ⋅⋅⋅[Material](https://github.com/Kopernicus/Kopernicus/wiki/ScaledVersion_Material) { }
+* ⋅⋅⋅[Coronas](https://github.com/Kopernicus/Kopernicus/wiki/Coronas) { }
+* ⋅⋅⋅⋅⋅⋅[Corona](https://github.com/Kopernicus/Kopernicus/wiki/Coronas) { }
+* ⋅⋅⋅⋅⋅⋅⋅⋅⋅[Material](https://github.com/Kopernicus/Kopernicus/wiki/Corona_Material) { }
 * [Orbit](https://github.com/Kopernicus/Kopernicus/wiki/Orbit) { }
 * [SolarPowerCurve](https://github.com/Kopernicus/Kopernicus/wiki/SolarPowerCurve) { }
 
