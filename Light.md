@@ -1,0 +1,50 @@
+The `Light { }` subnode in a configuration file for Kopernicus describes the light quality of the star itself. 
+
+### Subnodes
+***
+* [brightnessCurve { }](https://github.com/BryceSchroeder/Kopernicus/wiki/brightnessCurve)
+
+## Explanation:
+***
+|Property|Format|Description|
+|--------|------|-----------|
+|**sunFlare**|?string?|?path to a file?
+|**sunlightColor**|4-tuple|RGBA in 0-1 scale. Light cast in-game
+|**sunlightIntensity**|float| ?
+|**sunlightShadowStrength**|float|?
+|**scaledSunlightColor**|4-tuple|RGBA in 0-1 scale. Applied to _ScaledSpace_ mesh of celestials
+|**scaledSunlightIntensity**|float| ?
+|**IVASunColor**|4-tuple|RGBA in 0-1 scale. _scaledSunlightColor_ inside cockpits
+|**IVASunIntensity**|float| ?
+|**ambientLightColor**|?4-tuple?|RGBA in 0-1 scale.
+|**sunLensFlareColor**|4-tuple|RGBA in 0-1 scale.
+|**givesOffLight**|boolean|_True_ or _False_. Does the body emit light?
+|**sunAU**|float| Distance in meters. ?Something to do with setting AU from parent star to home world?
+|**luminosity**|float| ?W/m2 reaching top of atmosphere of home world (1AU away from primary)?
+|**insolation**|float| ?value modifying _luminosity_ for power reaching surface?
+|**radiationFactor**|float|?
+
+
+##Example:
+            Light
+            {
+                sunlightColor = 1.0,0.384,0.345,1.0
+                sunlightIntensity = 0.9
+                sunlightShadowStrength = 0.75
+                scaledSunlightColor = 1.0,0.384,0.345,1.0
+                scaledSunlightIntensity = 0.9
+                IVASunColor = 1.0,0.384,0.345,1.0
+                IVASunIntensity = 0.9
+                ambientLightColor = 0.6,0.06,0.06,1.0
+                sunLensFlareColor = 1.0,0.352,0.301,1.0
+                givesOffLight = true
+                luminosity = 1360
+                insolation = 0.15
+                sunAU = 13599840256
+                brightnessCurve
+                {
+                    key = -0.01573471 0.217353 1.706627 1.706627
+                    key = 5.084181 3.997075 -0.001802375 -0.001802375
+                    key = 38.56295 1.82142 0.0001713 0.0001713
+                }
+            }
