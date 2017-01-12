@@ -3,7 +3,7 @@ Kopernicus uses a node-based syntax to load its configuration, which is basicall
 * [Debug](https://github.com/BryceSchroeder/Kopernicus/wiki/Debug) { }
 * [Template](https://github.com/BryceSchroeder/Kopernicus/wiki/Template) { }
 * [Properties](https://github.com/BryceSchroeder/Kopernicus/wiki/Properties){ } 
-⋅⋅* [ScienceValues](https://github.com/Kopernicus/Kopernicus/wiki/ScienceValues) { }
+* ⋅⋅⋅[ScienceValues](https://github.com/Kopernicus/Kopernicus/wiki/ScienceValues) { }
 * [ScaledVersion](https://github.com/Kopernicus/Kopernicus/wiki/ScaledVersion) { }
 * [Light](https://github.com/Kopernicus/Kopernicus/wiki/Light) { }
 * [brightnessCurve](https://github.com/Kopernicus/Kopernicus/wiki/brightnessCurve) { }
