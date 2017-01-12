@@ -40,7 +40,7 @@ _**coreTemperatureOffset** = ?_
 
 **timewarpAltitudeLimits** = An array of numbers that determines at which altitude above sealevel certain timewarp altitudes become available. 0 30000 30000 60000 100000 300000 600000 800000 means that 1x timewarp is available at 0 meters, 5x timewarp at 30000 meters all the way up to the max timewarp starting at 800000 meters.
 
-**sphereOfInfluence** = In meters. The sphere of influence of the body. This is generally as described [here](http://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence). In case you need it to be unrealistically big or small you can change it here.
+**sphereOfInfluence** = In meters. The sphere of influence of the body. This is generally calculated as described [here](http://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence). In case you need it to be unrealistically big or small you can change it here.
 
 _**hillSphere** = ?[2]_
 
