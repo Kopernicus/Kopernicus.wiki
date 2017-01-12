@@ -3,7 +3,7 @@ The `Properties { }` node in a configuration file for Kopernicus describes the p
 ### Subnodes
 ***
 * [Biomes { }](https://github.com/BryceSchroeder/Kopernicus/wiki/Biomes)
-* [ScienceValues {}] = Scientific experiment value multipliers
+* [ScienceValues {}](https://github.com/Kopernicus/Kopernicus/wiki/ScienceValues) = Scientific experiment value multipliers
 
 ## Explanation:
 ***
