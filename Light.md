@@ -38,9 +38,9 @@ The `Light { }` subnode in a configuration file for Kopernicus describes the lig
                 ambientLightColor = 0.6,0.06,0.06,1.0
                 sunLensFlareColor = 1.0,0.352,0.301,1.0
                 givesOffLight = true
+                sunAU = 13599840256
                 luminosity = 1360
                 insolation = 0.15
-                sunAU = 13599840256
                 brightnessCurve
                 {
                     key = -0.01573471 0.217353 1.706627 1.706627
