@@ -40,7 +40,7 @@ _**coreTemperatureOffset** = ?_
 
 **timewarpAltitudeLimits** = An array of numbers that determines at which altitude above sealevel certain timewarp altitudes become available. 0 30000 30000 60000 100000 300000 600000 800000 means that 1x timewarp is available at 0 meters, 5x timewarp at 30000 meters all the way up to the max timewarp starting at 800000 meters.
 
-**sphereOfInfluence** = In meters. The sphere of influence of the body. This is generally determined by the GeeASL/Mass of the body[1], but in case you need it to be unrealistically big or small you can change it here.
+**sphereOfInfluence** = In meters. The sphere of influence of the body. This is generally as described [here](http://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence). In case you need it to be unrealistically big or small you can change it here.
 
 _**hillSphere** = ?[2]_
 
@@ -58,7 +58,6 @@ _**maxZoom** = ?Max Zoom limit for TrackingStation and MapView. Set the number o
 
 **biomeMap** = The path to the biome map texture, without the GameData in front of it and with an extension. See the Biome subnode for more information
 
-* [1] This does not appear to be true of stock planets and moons in KSP
 * [2] How does this functionally differ from sphere of influence?
 * [3] Shouldn't this be determined by the orbit nodes's semiMajorAxis?
 
