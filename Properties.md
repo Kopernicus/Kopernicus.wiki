@@ -58,9 +58,9 @@ _**maxZoom** = ?Max Zoom limit for TrackingStation and MapView. Set the number o
 
 **biomeMap** = The path to the biome map texture, without the GameData in front of it and with an extension. See the Biome subnode for more information
 
-[1] This does not appear to be true of stock planets and moons in KSP
-[2] How does this functionally differ from sphere of influence?
-[3] Shouldn't this be determined by the orbit nodes's semiMajorAxis?
+* [1] This does not appear to be true of stock planets and moons in KSP
+* [2] How does this functionally differ from sphere of influence?
+* [3] Shouldn't this be determined by the orbit nodes's semiMajorAxis?
 
 
 ##Example:
