@@ -10,13 +10,13 @@ The `Properties { }` node in a configuration file for Kopernicus describes the p
 
 **description** = Here goes the description for the info box of the body that you can access in map view.
 
-**starLuminosity** = Multiplies the luminosity by the given value(relative to stock sun). Used (gasp) for stars.
+_**starLuminosity** = ?Multiplies the luminosity by the given value(relative to stock sun). Used (gasp) for stars.?_
 
 **radius** = The radius (half of the body's diameter) of the body in meters.
 
 **mass** =  The mass of the body in kilograms. You can use scientific notation here, like `1234567+e20` f.e.
 
-**gravParameter** = ?The gravitational acceleration in m/s<sup>2</sup>? This value can be calculated using the mass, radius, and the gravitational constant (G=6.67408 × 10<sup>-11</sup> m<sup>3</sup> kg<sup>-1</sup> s<sup>-2</sup>): gravParameter = (G*mass/(radius<sup>2</sup>))
+_**gravParameter** = ?The gravitational acceleration in m/s<sup>2</sup>? This value can be calculated using the mass, radius, and the gravitational constant (G=6.67408 × 10<sup>-11</sup> m<sup>3</sup> kg<sup>-1</sup> s<sup>-2</sup>): gravParameter = (G*mass/(radius<sup>2</sup>))?_
 
 **geeASL** = The gravitational parameter at sea level in Gs. For Earth/Kerbin this would simply be 1. If the reference body is Kerbin, which has an acceleration of gravity of 9.8m/s<sup>2</sup>, geeASL= gravParameter/9.8
 
@@ -38,7 +38,7 @@ The `Properties { }` node in a configuration file for Kopernicus describes the p
 
 [1] This does not appear to be true of stock planets and moons in KSP
 
-Example:
+##Example:
 
         Properties
         {
