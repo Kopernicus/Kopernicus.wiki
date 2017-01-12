@@ -40,18 +40,18 @@ The `Properties { }` node in a configuration file for Kopernicus describes the p
 
 Example:
 
-`        Properties`
-        {`
-            `description = Some nice description       `
-            `radius = 600000`
-            `mass = 5.29E+22`
-            `gravParameter = 9.81`
-            `geeASL = 1.0`
-            `rotates = true`
-            `rotationPeriod = 21600`
-            `initialRotation = 0`
-            `tidallyLocked = false`
-            `isHomeWorld =   true`
-            `timewarpAltitudeLimits = 0 30000 30000 60000 100000 300000 600000 800000`
-            `sphereOfInfluence = 84159286`
-        `}`
+        Properties
+        {
+            description = Some nice description
+            radius = 600000
+            mass = 5.29E+22
+            gravParameter = 9.81
+            geeASL = 1.0
+            rotates = true
+            rotationPeriod = 21600
+            initialRotation = 0
+            tidallyLocked = false
+            isHomeWorld =   true
+            timewarpAltitudeLimits = 0 30000 30000 60000 100000 300000 600000 800000
+            sphereOfInfluence = 84159286
+        }
