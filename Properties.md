@@ -3,6 +3,7 @@ The `Properties { }` node in a configuration file for Kopernicus describes the p
 ### Subnodes
 ***
 * [Biomes { }](https://github.com/BryceSchroeder/Kopernicus/wiki/Biomes)
+* ScienceValues = Scientific experiment value multipliers
 
 ### Example code
 ***
@@ -13,7 +14,9 @@ The `Properties { }` node in a configuration file for Kopernicus describes the p
 
 **mass** =  The mass of the body in kilograms. You can use scientific notation here, like `1234567+e20` f.e.
 
-**geeASL** = The gravitational parameter at sea level in Gs. For Earth/Kerbin this would simply be 1.
+**gravParameter** = ?The gravitational acceleration in m/s<sup>2</sup>? This value can be calculated using the mass, radius, and the gravitational constant (G=6.67408 × 10<sup>-11</sup> m<sup>3</sup> kg<sup>-1</sup> s<sup>-2</sup>): gravParameter = (G*mass/(radius<sup>2</sup>))
+
+**geeASL** = The gravitational parameter at sea level in Gs. For Earth/Kerbin this would simply be 1. If the reference body is Kerbin, which has an acceleration of gravity of 9.8m/s<sup>2</sup>, geeASL= gravParameter/9.8
 
 **rotates** = A true/false statement that determines if the body rotates or not. In reality no celestial body doesn't rotate, but in KSP the Sun, aka Kerbol, doesn't rotate.
 
@@ -27,4 +30,8 @@ The `Properties { }` node in a configuration file for Kopernicus describes the p
 
 **timewarpAltitudeLimits** = An array of numbers that determines at which altitude above sealevel certain timewarp altitudes become available. 0 30000 30000 60000 100000 300000 600000 800000 means that 1x timewarp is available at 0 meters, 5x timewarp at 30000 meters all the way up to the max timewarp starting at 800000 meters.
 
-**sphereOfInfluence** = In meters the sphere of influence of the body. This is generally determined by the GeeASL/Mass of the body, but in case you need it to be unrealistically big or small you can change it here.
+**sphereOfInfluence** = In meters the sphere of influence of the body. This is generally determined by the GeeASL/Mass of the body[1], but in case you need it to be unrealistically big or small you can change it here.
+
+**biomeMap** = file path to the image file for the biomes. Used in conjunction with the Biome subnode to define the biomes on your body
+
+[1] This does not appear to be true of stock planets and moons in KSP
