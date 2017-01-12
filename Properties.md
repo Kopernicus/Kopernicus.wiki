@@ -12,8 +12,6 @@ The `Properties { }` node in a configuration file for Kopernicus describes the p
 
 **useTheInName** = True/False. If the body name should be prefixed with "the" in some situations.
 
-_**starLuminosity** = ?Multiplies the luminosity by the given value(relative to stock sun). Used (gasp) for stars.?_
-
 **radius** = The radius (half of the body's diameter) of the body in meters.
 
 **mass** =  The mass of the body in kilograms. You can use scientific notation here, like `1234567+e20` f.e.
