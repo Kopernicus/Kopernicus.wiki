@@ -5,10 +5,12 @@ The `Properties { }` node in a configuration file for Kopernicus describes the p
 * [Biomes { }](https://github.com/BryceSchroeder/Kopernicus/wiki/Biomes)
 * [ScienceValues {}] = Scientific experiment value multipliers
 
-### Example code
+## Explanation:
 ***
 
 **description** = Here goes the description for the info box of the body that you can access in map view.
+
+**starLuminosity** = Multiplies the luminosity by the given value(relative to stock sun). Used (gasp) for stars.
 
 **radius** = The radius (half of the body's diameter) of the body in meters.
 
@@ -30,8 +32,27 @@ The `Properties { }` node in a configuration file for Kopernicus describes the p
 
 **timewarpAltitudeLimits** = An array of numbers that determines at which altitude above sealevel certain timewarp altitudes become available. 0 30000 30000 60000 100000 300000 600000 800000 means that 1x timewarp is available at 0 meters, 5x timewarp at 30000 meters all the way up to the max timewarp starting at 800000 meters.
 
-**sphereOfInfluence** = In meters the sphere of influence of the body. This is generally determined by the GeeASL/Mass of the body[1], but in case you need it to be unrealistically big or small you can change it here.
+**sphereOfInfluence** = In meters. The sphere of influence of the body. This is generally determined by the GeeASL/Mass of the body[1], but in case you need it to be unrealistically big or small you can change it here.
 
 **biomeMap** = The path to the biome map texture, without the GameData in front of it and with an extension. See the Biome subnode for more information
 
 [1] This does not appear to be true of stock planets and moons in KSP
+
+Example:
+
+Properties
+        {
+            description = Some nice description       
+            radius = 600000
+            mass = 5.29E+22
+            gravParameter = 9.81
+            geeASL = 1.0
+            rotates = true
+            rotationPeriod = 21600
+            initialRotation = 0
+            tidallyLocked = false
+            isHomeWorld =   true
+            timewarpAltitudeLimits = 0 30000 30000 60000 100000 300000 600000 800000
+            sphereOfInfluence = 84159286
+
+        }
