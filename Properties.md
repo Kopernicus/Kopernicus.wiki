@@ -16,7 +16,7 @@ The `Properties { }` node in a configuration file for Kopernicus describes the p
 
 **mass** =  The mass of the body in kilograms. You can use scientific notation here, like `1234567+e20` f.e.
 
-**gravParameter** = G*mass. This is the parameter that is used in the actual simulation. The gravitational acceleration in any point would be calculated as gravParameter/r<sup>2<sup> where r is a distance from that point to the body center.
+**gravParameter** = G*mass. This is the parameter that is used in the actual simulation. The gravitational acceleration in any point would be calculated as gravParameter/r<sup>2</sup> where r is a distance from that point to the body center.
 
 **geeASL** = The gravitational parameter at sea level in Gs. For Earth/Kerbin this would simply be 1. If the reference body is Kerbin, which has an acceleration of gravity of 9.8m/s<sup>2</sup>, geeASL= gravParameter/9.8
 
