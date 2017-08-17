@@ -2,4 +2,4 @@ Kopernicus uses a node-based syntax to load it's configuration, which is basical
 ***
 * [Template { }](https://github.com/BryceSchroeder/Kopernicus/wiki/Template)
 * [Properties { }](https://github.com/BryceSchroeder/Kopernicus/wiki/Properties)
-
+* [[Rings]] { }
