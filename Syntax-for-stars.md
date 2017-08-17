@@ -13,5 +13,5 @@ Kopernicus uses a node-based syntax to load its configuration, which is basicall
 * ⋅⋅⋅⋅⋅⋅⋅⋅⋅[Material](https://github.com/Kopernicus/Kopernicus/wiki/Corona_Material) { }
 * [Orbit](https://github.com/Kopernicus/Kopernicus/wiki/Orbit) { }
 * [SolarPowerCurve](https://github.com/Kopernicus/Kopernicus/wiki/SolarPowerCurve) { }
-
+* [[Rings]] { }
 
