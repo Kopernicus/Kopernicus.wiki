@@ -19,7 +19,7 @@ The Orbit node goes in the Body node.
 referenceBody is what the object orbits. put in its name exactly as it is spelled.   
 color is the color of the orbit. it is a RGBA value, meaning the 1st number is how much red, 2nd is how much green, and 3rd is how much blue. the fourth value is how opaque the orbit appears, and it is 1 for every stock planet. each number is a value between 0 and 1 and reflects between 0 and 100%. searching RGB color picker in google gives several sites to allow you to visualise this.  
 inclination is how tilted the orbit is in degrees. 0 = normal, 90 = polar, 180 = retrograde ect...
-eccentricity is the difference between your planets apoapsis and periapsis. it is a value between 0 and 1 where 0 is a perfect circle and 1 is a straight line.   
+eccentricity is the difference between your planets apoapsis and periapsis. it is a value between 0 and 1 where 0 is a perfect circle and 1 is a straight line. 0.5 would give an oval shape.   
 semiMajorAxis is the average altitude of the planet above its referencebody's center.   
 longitudeOfAscendingNode is where the planet crosses the equator. it is useless without inclination.  
 argumentOfPeriapsis changes what longitude the periapsis is over.  
