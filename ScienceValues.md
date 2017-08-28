@@ -1,4 +1,4 @@
-This is a subblock of the [Properties](https://github.com/BryceSchroeder/Kopernicus/wiki/Properties) block. It defines the scientific experiment values for a body.
+This is a subblock of the [Properties](https://github.com/BryceSchroeder/Kopernicus/wiki/Properties) block. It defines the scientific experiment values for a body. The amount of science you normally get at each location is multiplied by this number. orbit around Kerbin has a multiplier of 1. Decimal values like 0.5 also work if you want a given situation to produce less science than orbit around Kerbin.
 
 ## Explanation:
 
