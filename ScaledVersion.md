@@ -11,8 +11,8 @@ The `ScaledVersion { }` node in a configuration file for Kopernicus is a less-de
 |Property|Format|Description|
 |--------|------|-----------|
 |**type**|string|Either _Vacuum_ or _Atmospheric_, depending on whether the body has an atmosphere or not
-|**fadeStart**|float|?Value between 0.0 and 1.0?Does?
-|**fadeEnd**|float|?Value between 0.0 and 1.0?Does?
+|**fadeStart**|float|Altitude, in meters, at which the transition to ScaledSpace starts
+|**fadeEnd**|float|Altitude, in meters, at which the transition to ScaledSpace ends
 |**sphericalModel**|boolean|_True_ or _False_?Does?
 |**deferMesh**|boolean|_True_ or _False_?Does?
 
