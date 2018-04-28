@@ -53,6 +53,19 @@ Rings
         longitudeOfAscendingNode = 30
         // Number of seconds the ring takes to rotate once (only noticeable if `tiles` not 0)
         rotationPeriod = 600
+
+        // Added in 1.4.2-1, allows deformation of rings
+        InnerRadiusMultiplier
+        {
+	    // key = <angle (degrees)> <multiplier> <in-tangent (optional)> <out-tangent (optional)>
+   	    // add as many key values as you need
+            key = 0 1 0 0
+        }﻿
+        OuterRadiusMultiplier
+        {
+            // same applies as InnerRadiusMultiplier
+	    key = 0 1 0 0
+        }﻿
     }
 }
 ```
