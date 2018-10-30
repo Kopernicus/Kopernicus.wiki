@@ -19,8 +19,8 @@ The `Light { }` subnode in a configuration file for Kopernicus describes the lig
 |**ambientLightColor**|4-tuple|RGBA values in 0-1 scale.
 |**sunLensFlareColor**|4-tuple|RGBA values in 0-1 scale.
 |**givesOffLight**|boolean|_True_ or _False_. Determines whether the body emits light, or whether it's an object like a black hole.
-|**sunAU**|float| Distance in meters. ?Something to do with setting AU from parent star to home world? What's it for?
-|**luminosity**|float| ?W/m2 reaching top of atmosphere of home world (1AU away from primary)?
+|**sunAU**|float| Distance in meters. ?Something to do with setting AU from parent star to home world? What's it for? we know it does not affect star luminocity calcuation.
+|**luminosity**|float| ?W/m2 reaching top of atmosphere of home world (1AU away from primary) You can use it to calcuate the star luminocity by (4 * Math.PI * kerbinAU * kerbinAU * luminosity) / kerbalLuminocity
 |**insolation**|float| ?value modifying _luminosity_ for power reaching surface?
 |**radiationFactor**|float|?Description here?
 
