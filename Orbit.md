@@ -24,7 +24,7 @@ The Orbit node goes in the Body node.
 * longitudeOfAscendingNode is where the orbit ascends above the reference plane. This is what makes two polar orbits that are at 90 degrees to each other different. 0-360. Essentially, the angles of inclination and longitudeOfAscendingNode will define the plane of the orbit. 
 * argumentOfPeriapsis: Angle around the orbit where the periapsis will occur. 0-360. Important for eccentric orbits.
 * meanAnomalyAtEpoch and epoch both say where the planet is on day 0. Position on the orbit where the planet actually is at the epoch, in radians. 0-2pi.
-*meanAnomalyAtEpochD = meanAnomalyAtEpoch in degrees. 0-360.  Chose EITHER ..AtEpoch OR ...AtEpochD
-*epoch = Time in seconds since the beginning of the space program that we use to reference MeanAnomaly. (In general, the epoch is the date and time that the measurements of an orbit are made)
+* meanAnomalyAtEpochD = meanAnomalyAtEpoch in degrees. 0-360.  Chose EITHER ..AtEpoch OR ...AtEpochD
+* epoch = Time in seconds since the beginning of the space program that we use to reference MeanAnomaly. (In general, the epoch is the date and time that the measurements of an orbit are made)
 
 NOTE: Hyperedit uses these same values. simply move your planet around with it and copy the values out of its "complex" tab into their respective feilds in the config. beware of SOI's changing size when they reload to adjust for the new position.
