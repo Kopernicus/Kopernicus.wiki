@@ -23,7 +23,7 @@ Welcome to the Kopernicus wiki!
 * [Rings](https://github.com/Kopernicus/Kopernicus/wiki/Rings)
 * [Particles](https://github.com/Kopernicus/Kopernicus/wiki/Particles)
 * [SpaceCenter](https://github.com/Kopernicus/Kopernicus/wiki/SpaceCenter)
-* [Debug](https://github.com/Kopernicus/Kopernicus/wiki/Debug)
+* [Debug](https://kopernicus.tmsp.io/debug)
 
 #### [Asteroid](https://github.com/Kopernicus/Kopernicus/wiki/Asteroid)
 * [Locations](https://github.com/Kopernicus/Kopernicus/wiki/Locations)
