@@ -1,9 +1,5 @@
 Welcome to the Kopernicus wiki!
 ***
-### General
-* [FAQ](https://github.com/Kopernicus/Kopernicus/wiki/FAQ)
-* [Config & ModuleManager](https://github.com/Kopernicus/Kopernicus/wiki/Config)
-
 ### Config parameters
 #### [Body](https://github.com/Kopernicus/Kopernicus/wiki/Body)
 * [Template](https://github.com/Kopernicus/Kopernicus/wiki/Template)
