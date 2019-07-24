@@ -1,1 +1,1 @@
-**This wiki has been deprecated. Please check out the new Kopernicus wiki at [https://kopernicuswiki.github.io](https://kopernicuswiki.github.io)**
+**This wiki has been deprecated. Please check out the new Kopernicus wiki at [https://kopernicus.github.io/wiki](https://kopernicus.github.io/wiki)**
