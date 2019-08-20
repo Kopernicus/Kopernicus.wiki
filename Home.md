@@ -1,7 +1,7 @@
 Welcome to the Kopernicus wiki! 
-WARNING: 
 
-THIS WIKI IS NO LONGER MAINTAINED. An updated and active version can be found at [https://kopernicus.github.io/wiki](https://kopernicus.github.io/wiki)
+
+WARNING: THIS WIKI IS NO LONGER MAINTAINED. An updated and active version can be found at [https://kopernicus.github.io/wiki](https://kopernicus.github.io/wiki)
 ***
 ### Config parameters
 #### [Body](https://github.com/Kopernicus/Kopernicus/wiki/Body)
