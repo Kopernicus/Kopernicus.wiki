@@ -1,0 +1,1 @@
+Particles were removed in Kopernicus 1.8.1 and later.
