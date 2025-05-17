@@ -4,4 +4,4 @@ The `Material { }` node describes how the body looks from space, the map view, a
 ## Subnodes
 
 ***
-* [Gradient { }](https://kopernicuswiki.github.io/main/ScaledSpace/Material/Gradient.html)\
+* [Gradient { }](https://kopernicuswiki.github.io/main/ScaledSpace/Material/Gradient.html)
